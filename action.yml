@@ -1,4 +1,4 @@
-name: "PR Title Check"
+name: "PR Title Convention Check"
 description: "Fails if a PR title does not follow a conventional commit pattern (Commitizen-compatible by default)."
 branding:
   icon: "tag"
